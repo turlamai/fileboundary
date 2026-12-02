@@ -43,9 +43,9 @@
 ;; docs/update-contract.md. scripts/check-release-signing-key.sh parses
 ;; this define (keep the literal on its own line below the define).
 (define update-public-key-b64
-  "MCowBQYDK2VwAyEArvV2uAAWCwR4Gxym7V4gmsnq6f140fp4MzporEbx2Oc=")
+  "MCowBQYDK2VwAyEA7WWFcdrOgZY5U3C6bhTDGtSRUe6lxq/dcCTLI6dMsYs=")
 
-(define update-key-id "fileboundary-2026-11")
+(define update-key-id "fileboundary-2026-12")
 
 ;; Manifest fetch uses the moving latest feed; artifact URLs inside the
 ;; signed manifest are pinned to the concrete release tag.

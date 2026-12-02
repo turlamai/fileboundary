@@ -11,7 +11,7 @@ SHA-256-only `manifest.json` channel, which is retired.
 - The channel feed is the rivet signed-manifest wrapper
   (`update-stable.json`): an inner rivet update manifest, base64-wrapped
   with an Ed25519 signature and key id. The trust root (SPKI DER, base64)
-  is embedded in `app/update.rkt`; the key id is `fileboundary-2026-11`.
+  is embedded in `app/update.rkt`; the key id is `fileboundary-2026-12`.
 - The payload is attacker-controlled until the signature verifies: the
   wrapper is authenticated *before* semantic parsing (rivet
   `verify-signed-manifest` semantics; HTTP feeds are rejected outright).

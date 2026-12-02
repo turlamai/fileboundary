@@ -88,7 +88,7 @@ jobs:
         shell: bash
         env:
           RIVET_UPDATE_PRIVATE_KEY_PEM: ${{ secrets.RIVET_UPDATE_PRIVATE_KEY }}
-          RIVET_UPDATE_KEY_ID: fileboundary-2026-11
+          RIVET_UPDATE_KEY_ID: fileboundary-2026-12
         run: |
           set -euo pipefail
           # RUNNER_TEMP is a Windows path that survives across steps; a
@@ -159,7 +159,7 @@ jobs:
             --build 1 `
             --channel stable `
             --base-url "https://github.com/${{ github.repository }}/releases/download/v$($env:VERSION)" `
-            --key-id fileboundary-2026-11 `
+            --key-id fileboundary-2026-12 `
             --private-key "${{ env.RIVET_UPDATE_KEY_DER }}" `
             --public-key "${{ env.RIVET_UPDATE_PUBLIC_DER }}" `
             --output dist/release/update-stable.json
@@ -175,7 +175,7 @@ jobs:
         run: |
           raco rivet verify-release-assets --manifest dist/release/update-stable.json `
             --public-key "${{ env.RIVET_UPDATE_PUBLIC_DER }}" `
-            --key-id fileboundary-2026-11 `
+            --key-id fileboundary-2026-12 `
             --application-id dev.turlamai.fileboundary `
             --base-url "https://github.com/${{ github.repository }}/releases/download/v$($env:VERSION)" `
             --dir dist/release `
