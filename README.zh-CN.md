@@ -1,5 +1,7 @@
 # FileBoundary
 
+[产品设计规范](design/DESIGN.md) · [交互原型](design/index.html) · [官网源码](site/index.html)
+
 **Windows 原生的文件加密诊断与对抗恢复研究工具集。本地优先，原生 Windows GUI 与 agent 友好 CLI。**
 
 [English](README.md) · **中文**

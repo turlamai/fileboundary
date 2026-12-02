@@ -4,6 +4,10 @@
 
 **English** · [中文](README.zh-CN.md)
 
+## Product design
+
+[Design specification](design/DESIGN.md) · [Interactive prototype source](design/index.html) · [Website source](site/index.html)
+
 ## Status
 
 **v0.2.0 released** — the adversarial recovery core is productized on the headless CLI ([release](https://github.com/turlamai/fileboundary/releases/tag/v0.2.0)). Three-layer accounting, per the engineering charter:
