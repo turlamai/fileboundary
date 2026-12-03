@@ -1,0 +1,17 @@
+name: Product surface checks
+on:
+  pull_request:
+    paths: ['site/**', 'design/**', 'README*', 'docs/**', 'scripts/check-product-surface.py', '.github/workflows/product-surface.yml']
+  push:
+    branches: [main]
+    paths: ['site/**', 'design/**', 'scripts/check-product-surface.py', '.github/workflows/product-surface.yml']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check-product-surface.py
+      - run: node --check design/prototype/prototype.js
+      - run: node --check site/family.js
